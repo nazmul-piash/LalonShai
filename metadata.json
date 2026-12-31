@@ -1,0 +1,6 @@
+{
+  "name": "লালন আর্কাইভ",
+  "description": "গান · ভাব · সোর্স — লালন-গীতিকা (১৯৫৮) ভিত্তিক প্রামাণ্য বাংলা বাউল সংকলন ও পাঠকক্ষ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
